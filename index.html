@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="design.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <title>Gerador de Perfis</title>
+</head>
+
+<body>
+    <main>
+        <h1>Gerador de Perfis</h1>
+        <h2>Quantos perfis deseja gerar?</h2>
+        <input type="number" value="1">
+        <button type="submit" id="botao" onclick="Gerador(event)">gerar</button>
+        <div class="container">
+            <img id="foto" src="favicon.png" alt="carregando...">
+            <div class="info">
+                <label for="nome">Nome</label>
+                <input id="nome" type="text" disabled value="matheus">
+                
+                <label for="email">E-mail</label>
+                <input id="email" type="text" disabled value="email">
+                
+                <label for="data">Aniversário</label>
+                <input id="data" type="text" disabled value="11/06/2008">
+                
+                <label for="endereco">Endereço</label>
+                <input id="endereco" type="text" disabled value="endereço">
+                
+                <label for="telefone">Telefone</label>
+                <input id="telefone" type="text" disabled value="999999999">
+                
+                <label for="senha">Senha</label>
+                <input id="senha" type="text" disabled value="senha">
+            </div>
+        </div>
+    </main>
+    <script src="code.js"></script>
+</body>
+
+</html>
